@@ -1,6 +1,7 @@
 # Hey, I'm Nerisma
 
-I made [**Pi Livecraft**](https://github.com/ItsNerisma/pi-livecraft), a Pi client you can edit while it runs. Good luck remembering what you opened it for.
+I made [**Pi Livecraft**](https://github.com/ItsNerisma/pi-livecraft), a Pi client you can edit while it runs.
+I also like to have fun with the Switch 2 :)
 
 ---
 
@@ -14,9 +15,14 @@ My terminal setup: [Input Revamp](https://github.com/ItsNerisma/pi-input-revamp)
 
 ### Switch 2
 
-Homebrew: [HOME Tiles](https://github.com/ItsNerisma/sw2-home-tiles) and [Web File Manager](https://github.com/ItsNerisma/sw2-webfile-manager).
+#### Homebrews
 
-For development: [kaiHEN Remote Devtools](https://github.com/ItsNerisma/kaihen-remote-devtools) and [sw2-log-lib](https://github.com/ItsNerisma/sw2-log-lib).
+- [Home Tiles](https://github.com/ItsNerisma/sw2-home-tiles)
+- [Web File Manager](https://github.com/ItsNerisma/sw2-webfile-manager).
+
+#### Dev stuff
+- [kaiHEN Remote Devtools](https://github.com/ItsNerisma/kaihen-remote-devtools)
+- [sw2-log-lib](https://github.com/ItsNerisma/sw2-log-lib).
 
 ---
 

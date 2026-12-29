@@ -17,9 +17,9 @@ My terminal setup: [Input Revamp](https://github.com/ItsNerisma/pi-input-revamp)
 
 #### Exploits
 
--[CivSwitchFS](https://github.com/ItsNerisma/CivSwitchFS) > Jailbreak with Civ7 (Pespsipu original SmileBasic4 exploit ported and reworked in a way that is fast and reliable for Civ7)
--[CivSwitchLDN](https://github.com/ItsNerisma/CivSwitchLDN) > Userland exploit (from Gezine) through LDN and Civ7
--[CivSwitchAndroid](https://github.com/ItsNerisma/CivSwitchAndroid) > Userland exploit (from Gezine) through a rooted android phone
+- [CivSwitchFS](https://github.com/ItsNerisma/CivSwitchFS) > Jailbreak with Civ7 (Pespsipu original SmileBasic4 exploit ported and reworked in a way that is fast and reliable for Civ7)
+- [CivSwitchLDN](https://github.com/ItsNerisma/CivSwitchLDN) > Userland exploit (from Gezine) through LDN and Civ7
+- [CivSwitchAndroid](https://github.com/ItsNerisma/CivSwitchAndroid) > Userland exploit (from Gezine) through a rooted android phone
 
 #### Homebrews
 

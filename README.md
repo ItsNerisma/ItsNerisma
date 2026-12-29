@@ -29,6 +29,7 @@ My terminal setup: [Input Revamp](https://github.com/ItsNerisma/pi-input-revamp)
 #### Dev stuff
 - [kaiHEN Remote Devtools](https://github.com/ItsNerisma/kaihen-remote-devtools) > Dev tools for kaiHEN
 - [sw2-log-lib](https://github.com/ItsNerisma/sw2-log-lib) > My beloved logging system for Switch 2 homebrews
+- [sw2-notify-lib](https://github.com/ItsNerisma/sw2-notify-lib) > Show notifications from your homebrews, over the home menu or a game
 
 ---
 
